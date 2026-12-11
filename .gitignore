@@ -61,6 +61,4 @@ dkms.conf
 /tmp_check/
 regression.diffs
 regression.out
-test/sha256_selftest
-test/sha256_selftest_x86emu
 !/expected/*.out
